@@ -1,0 +1,818 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f0e8;
+  color: #1b1b18;
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+}
+
+a {
+  color: #1b1b18;
+  text-decoration: none;
+}
+
+h1 {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 500;
+}
+
+h2 {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 500;
+  font-size: 44px;
+}
+
+h3 {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 500;
+}
+
+p {
+  margin: 0;
+}
+
+.akcent-zielony {
+  color: #31564b;
+}
+
+button {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+input {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+textarea {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+.op {
+  margin-bottom: 20px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.nr {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #f4f0e8;
+  border-radius: 50%;
+  font-size: 10px;
+}
+
+.strona {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.gora {
+  min-width: 0;
+  padding: 15px 20px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 10px;
+  background-color: #f4f0e8;
+  border-bottom: 1px solid #1b1b18;
+}
+
+main {
+  min-width: 0;
+}
+
+.logo {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.logo_k {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #1b1b18;
+  border-radius: 50%;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  font-style: italic;
+  letter-spacing: 0;
+}
+
+.logo small {
+  display: block;
+  margin-top: 5px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.przycisk {
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid #1b1b18;
+  background: none;
+  font-size: 12px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.menu {
+  display: none;
+  grid-column: 1 / 3;
+  gap: 15px;
+  padding-top: 15px;
+}
+
+.otwarte {
+  display: grid;
+}
+
+.menu a {
+  font-size: 15px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.zamow {
+  display: none;
+}
+
+.start {
+  padding: 50px 20px 60px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 30px;
+}
+
+.info {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.start h1 {
+  font-size: 55px;
+  letter-spacing: -1px;
+}
+
+.kolko {
+  width: 110px;
+  height: 110px;
+  margin-top: 30px;
+  padding: 15px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #1b1b18;
+  border-radius: 50%;
+  font-size: 10px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.kolko:hover {
+  background-color: #1b1b18;
+  color: #fffdf8;
+}
+
+.prawa {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 15px;
+}
+
+.foto {
+  min-width: 0;
+}
+
+.podpis-foto {
+  padding-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  border-top: 1px solid #1b1b18;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.karta {
+  padding: 20px;
+  background-color: #d89aa4;
+  border: 1px solid #1b1b18;
+}
+
+.karta h2 {
+  font-size: 20px;
+  font-style: italic;
+}
+
+.karta p {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.manifest {
+  padding: 70px 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  background-color: #31564b;
+  color: #fffdf8;
+}
+
+.manifest-akcent {
+  color: #e7b9bf;
+}
+
+.mtekst {
+  display: grid;
+  gap: 15px;
+}
+
+.mtekst p {
+  max-width: 420px;
+  color: #d9e1dc;
+  font-size: 15px;
+  line-height: 2;
+}
+
+.manifest blockquote {
+  margin: 0;
+  padding-top: 25px;
+  border-top: 1px solid #8da69f;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 25px;
+  font-style: italic;
+  line-height: 1.35;
+}
+
+.kolekcja {
+  padding: 70px 20px;
+  display: grid;
+  gap: 40px;
+  background-color: white;
+}
+
+.knaglowek {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.knaglowek-opis {
+  max-width: 380px;
+  font-size: 15px;
+  line-height: 2;
+}
+
+.lista {
+  display: grid;
+  border-top: 1px solid #1b1b18;
+}
+
+.bukiet {
+  padding: 16px 0px;
+  display: grid;
+  grid-template-columns: 30px 80px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #1b1b18;
+}
+
+.bnr {
+  font-size: 10px;
+}
+
+.bnazwa h3 {
+  font-size: 20px;
+  font-style: italic;
+}
+
+.bnazwa p {
+  margin-top: 5px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.cena {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.blink {
+  display: none;
+}
+
+.paleta {
+  padding: 70px 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 50px;
+  background-color: #d89aa4;
+}
+
+.paleta .nr {
+  margin-bottom: 30px;
+}
+
+.pt {
+  max-width: 430px;
+  margin: 20px 0 30px;
+  font-size: 15px;
+  line-height: 2;
+}
+
+.kolory {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid #1b1b18;
+}
+
+.kolor {
+  min-height: 60px;
+  padding: 8px 4px;
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  border-bottom: 1px solid #1b1b18;
+  background: none;
+  text-align: left;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.kolor-odd {
+  border-right: 1px solid #1b1b18;
+}
+
+.kolor span {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid black;
+  border-radius: 50%;
+  font-size: 10px;
+}
+
+.kolor:hover {
+  text-decoration: underline;
+}
+
+.wybrany {
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.ramka {
+  padding: 10px;
+  background-color: white;
+  border: 1px solid black;
+}
+
+.pfoto {
+  min-width: 0;
+}
+
+.podpis-paleta {
+  margin-top: 15px;
+  padding-bottom: 10px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  border-bottom: 1px solid #1b1b18;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.cennik {
+  padding: 70px 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  background-color: #1b1b18;
+  color: #fffdf8;
+}
+
+.opcje {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.opcje article {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 50px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #666;
+}
+
+.rozmiar {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 35px;
+  font-style: italic;
+}
+
+.opcje p {
+  color: #aaa;
+  font-size: 15px;
+}
+
+.opcje strong {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.opcje small {
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 10px;
+}
+
+.opcje a {
+  grid-column: 1 / 4;
+  justify-self: end;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #fffdf8;
+  color: #fffdf8;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.opcje a:hover {
+  border-bottom-color: #d89aa4;
+  color: #d89aa4;
+}
+
+.galeria {
+  padding: 70px 20px 90px;
+  display: grid;
+  gap: 40px;
+}
+
+.gnaglowek {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5px;
+}
+
+.gnota {
+  max-width: 320px;
+  margin-top: 20px;
+  font-size: 15px;
+  line-height: 2;
+}
+
+.zdjecia {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.kadr {
+  min-width: 0;
+  padding: 8px 8px 16px;
+  background-color: white;
+  border: 1px solid black;
+}
+
+.podpis-kadr {
+  margin-top: 10px;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.kontakt {
+  padding: 70px 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 45px;
+  background-color: #d8a0aa;
+}
+
+.adres {
+  margin-top: 25px;
+  font-size: 15px;
+  line-height: 2;
+}
+
+.formularz {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.formularz label {
+  margin-top: 16px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.formularz input {
+  width: 100%;
+  padding: 10px 0;
+  border: 0;
+  border-bottom: 1px solid #1b1b18;
+  background: none;
+  font-size: 16px;
+}
+
+.formularz textarea {
+  width: 100%;
+  padding: 10px 0;
+  border: 0;
+  border-bottom: 1px solid #1b1b18;
+  background: none;
+  font-size: 16px;
+}
+
+.komunikat {
+  min-height: 20px;
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.formularz button {
+  width: 140px;
+  height: 140px;
+  justify-self: end;
+  border: 1px solid black;
+  border-radius: 50%;
+  background-color: #1b1b18;
+  color: white;
+  font-size: 11px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.formularz button:hover {
+  background-color: transparent;
+  color: #1b1b18;
+}
+
+.stopka {
+  min-width: 0;
+  padding: 50px 20px 20px;
+  display: grid;
+  gap: 30px;
+  background-color: #1b1b18;
+  color: #fffdf8;
+}
+
+.duzy {
+  font-size: 35px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.dol {
+  padding-top: 15px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  border-top: 1px solid #777;
+  color: #aaa;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.dol a {
+  color: #aaa;
+}
+
+.dol a:hover {
+  color: #fffdf8;
+}
+
+@media (min-width: 800px) {
+  h2 {
+    font-size: 65px;
+  }
+
+  .gora {
+    padding: 20px 60px;
+    grid-template-columns: auto 1fr auto;
+    gap: 30px;
+  }
+
+  .przycisk {
+    display: none;
+  }
+
+  .menu {
+    display: grid;
+    grid-column: auto;
+    grid-template-columns: repeat(4, auto);
+    justify-content: center;
+    gap: 35px;
+    padding-top: 0;
+  }
+
+  .menu a {
+    font-size: 10px;
+  }
+
+  .zamow {
+    display: block;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #1b1b18;
+    font-size: 10px;
+    text-transform: uppercase;
+  }
+
+  .start {
+    padding: 70px 100px 80px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 60px;
+    align-items: center;
+  }
+
+  .info {
+    grid-column: 1 / 3;
+  }
+
+  .start h1 {
+    font-size: 85px;
+  }
+
+  .manifest {
+    padding: 100px;
+    grid-template-columns: 70px 1fr 1fr;
+    gap: 40px 50px;
+  }
+
+  .mnaglowek {
+    grid-column: 2;
+  }
+
+  .mtekst {
+    grid-column: 3;
+    align-self: end;
+  }
+
+  .manifest blockquote {
+    grid-column: 2 / 4;
+  }
+
+  .kolekcja {
+    padding: 100px;
+  }
+
+  .knaglowek {
+    grid-template-columns: 1fr 0.6fr;
+    align-items: end;
+  }
+
+  .bukiet {
+    grid-template-columns: 60px 150px 1fr 100px 50px;
+    gap: 25px;
+  }
+
+  .bnazwa h3 {
+    font-size: 35px;
+  }
+
+  .blink {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border: 1px solid black;
+    border-radius: 50%;
+  }
+
+  .blink:hover {
+    background-color: #1b1b18;
+    color: #fffdf8;
+  }
+
+  .paleta {
+    padding: 100px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 75px;
+    align-items: center;
+  }
+
+  .cennik {
+    padding: 100px;
+    grid-template-columns: 0.6fr 1.4fr;
+    gap: 75px;
+  }
+
+  .opcje {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .opcje article {
+    grid-template-columns: 1fr auto;
+    gap: 15px;
+  }
+
+  .opcje p {
+    grid-column: 1 / 3;
+  }
+
+  .opcje a {
+    grid-column: 1 / 3;
+  }
+
+  .opcje a {
+    justify-self: start;
+  }
+
+  .galeria {
+    padding: 100px 100px 120px;
+  }
+
+  .gnaglowek {
+    grid-template-columns: 1fr 0.45fr;
+  }
+
+  .gnaglowek .op {
+    grid-column: 1 / 3;
+  }
+
+  .gnota {
+    align-self: end;
+    margin-top: 0;
+  }
+
+  .zdjecia {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .kontakt {
+    padding: 100px 120px;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+  }
+
+  .stopka {
+    padding: 60px 50px 24px;
+  }
+
+  .duzy {
+    font-size: 100px;
+  }
+
+  .dol {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .dol a {
+    justify-self: center;
+  }
+
+  .stopka-social {
+    justify-self: end;
+  }
+}
+
+@media (min-width: 1200px) {
+  .duzy {
+    font-size: 160px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .duzy {
+    font-size: 180px;
+  }
+}
